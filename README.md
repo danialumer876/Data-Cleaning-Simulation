@@ -97,7 +97,7 @@ Review the fully cleaned dataset in a table view. Use the Close button to return
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/ABarengi/Data-Cleaning-Simulation.git
+git clone https://github.com/danialumer876/Data-Cleaning-Simulation.git
 cd Data-Cleaning-Simulation
 ```
 
