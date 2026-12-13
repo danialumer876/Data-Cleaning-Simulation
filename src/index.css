@@ -1,0 +1,85 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  /* Dark mode — warm olive/dark earth tones matching reference */
+  --bg-primary: #131610;
+  --bg-secondary: #1a1d15;
+  --bg-tertiary: #222620;
+  --bg-surface: #2a2f24;
+  --bg-diagram: #161912;
+  --text-primary: #e8e4d9;
+  --text-secondary: #a8a28f;
+  --text-muted: #6b6a5a;
+  --border: #353a2c;
+  --border-light: #454b3a;
+  --accent: #7c9a5e;
+  --accent-dark: #5a7a3e;
+  --accent-soft: rgba(124, 154, 94, 0.15);
+  --accent-red: #c75d4a;
+  --accent-red-soft: rgba(199, 93, 74, 0.12);
+  --accent-green: #7c9a5e;
+  --accent-green-soft: rgba(124, 154, 94, 0.15);
+  --accent-blue: #6b8fad;
+  --accent-blue-soft: rgba(107, 143, 173, 0.15);
+  --accent-yellow: #c4a84d;
+  --accent-yellow-soft: rgba(196, 168, 77, 0.15);
+  --accent-orange: #c4854d;
+  --accent-orange-soft: rgba(196, 133, 77, 0.15);
+  --accent-purple: #9a7bbf;
+  --accent-purple-soft: rgba(154, 123, 191, 0.15);
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --grid-color: rgba(124, 154, 94, 0.08);
+  --grid-dot: rgba(124, 154, 94, 0.15);
+}
+
+.light {
+  --bg-primary: #f7f5ef;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #efeade;
+  --bg-surface: #e4dfce;
+  --bg-diagram: #f0ece0;
+  --text-primary: #2c2a22;
+  --text-secondary: #5c5848;
+  --text-muted: #8a8674;
+  --border: #d4cfbe;
+  --border-light: #e0dbcc;
+  --accent: #5a7a3e;
+  --accent-dark: #4a6632;
+  --accent-soft: rgba(90, 122, 62, 0.1);
+  --accent-red: #b04a3a;
+  --accent-red-soft: rgba(176, 74, 58, 0.08);
+  --accent-green: #5a7a3e;
+  --accent-green-soft: rgba(90, 122, 62, 0.1);
+  --accent-blue: #4a7a9a;
+  --accent-blue-soft: rgba(74, 122, 154, 0.1);
+  --accent-yellow: #9a8030;
+  --accent-yellow-soft: rgba(154, 128, 48, 0.1);
+  --accent-orange: #9a6530;
+  --accent-orange-soft: rgba(154, 101, 48, 0.1);
+  --accent-purple: #7a5aa0;
+  --accent-purple-soft: rgba(122, 90, 160, 0.1);
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  --grid-color: rgba(90, 122, 62, 0.06);
+  --grid-dot: rgba(90, 122, 62, 0.12);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
